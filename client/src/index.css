@@ -1,0 +1,8 @@
+/* Tailwind ki base styles */
+@tailwind base;
+
+/* Tailwind ke ready made components */
+@tailwind components;
+
+/* Tailwind ki saari utility classes */
+@tailwind utilities;
